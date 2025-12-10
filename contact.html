@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html lang="th">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>About Us - Trip.com</title>
+  </head>
+
+  <body>
+    <!-- header -->
+    <header>
+      <h1>Trip.com</h1>
+      <nav>
+        <ul>
+          <li><a href="index.html">หน้าแรก</a></li>
+          <li><a href="about.html">เกี่ยวกับเรา</a></li>
+          <li><a href="services.html">บริการ</a></li>
+          <li><a href="contact.html">ติดต่อ</a></li>
+        </ul>
+      </nav>
+    </header>
+
+    <hr />
+
+    <!-- Contact -->
+    <main>
+      <h1>ติดต่อฝ่ายบริการลูกค้า (Contact Customer Support)</h1>
+
+      <section id="contact-form">
+        <h2>ส่งข้อความถึงเรา</h2>
+        <p>
+          หากคุณมีปัญหาการจองหรือต้องการสอบถามข้อมูลเพิ่มเติม
+          กรุณากรอกแบบฟอร์มด้านล่าง
+        </p>
+
+        <form action="#" method="post">
+          <div>
+            <label for="name">ชื่อ-นามสกุล (Name):</label><br />
+            <input
+              type="text"
+              id="name"
+              name="name"
+              placeholder="ระบุชื่อของคุณ"
+              required
+            />
+          </div>
+          <br />
+
+          <div>
+            <label for="email">อีเมล (Email):</label><br />
+            <input
+              type="email"
+              id="email"
+              name="email"
+              placeholder="name@example.com"
+              required
+            />
+          </div>
+          <br />
+
+          <div>
+            <label for="subject">หัวข้อที่ต้องการติดต่อ:</label><br />
+            <select id="subject" name="subject">
+              <option value="booking">
+                สอบถามเรื่องการจอง (Booking Inquiry)
+              </option>
+              <option value="refund">การขอคืนเงิน (Refund)</option>
+              <option value="flight">ปัญหาเที่ยวบิน (Flight Issues)</option>
+              <option value="hotel">ปัญหาที่พัก (Hotel Issues)</option>
+              <option value="other">เรื่องอื่นๆ (Other)</option>
+            </select>
+          </div>
+          <br />
+
+          <div>
+            <label for="booking-id">หมายเลขการจอง (Booking ID) - ถ้ามี:</label
+            ><br />
+            <input type="text" id="booking-id" name="booking-id" />
+          </div>
+          <br />
+
+          <div>
+            <label for="message">ข้อความรายละเอียด:</label><br />
+            <textarea
+              id="message"
+              name="message"
+              rows="5"
+              cols="50"
+              placeholder="พิมพ์รายละเอียดปัญหาของคุณที่นี่..."
+              required
+            ></textarea>
+          </div>
+          <br />
+
+          <button type="submit">ส่งข้อความ</button>
+        </form>
+      </section>
+
+      <hr />
+    </main>
+  </body>
+</html>
