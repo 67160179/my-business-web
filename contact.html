@@ -4,132 +4,175 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Contact - Trip.com</title>
+
+    <link rel="stylesheet" href="css/styles.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
   </head>
 
   <body>
-    <!-- header -->
-    <header>
-      <h1>Trip.com</h1>
-      <nav>
-        <ul>
-          <li><a href="index.html">หน้าแรก</a></li>
-          <li><a href="about.html">เกี่ยวกับเรา</a></li>
-          <li><a href="services.html">บริการ</a></li>
-          <li><a href="contact.html">ติดต่อ</a></li>
-        </ul>
-      </nav>
-    </header>
+    <nav class="nav-bar">
+      <div class="logo">
+        <a href="index.html" style="color: white; text-decoration: none"
+          >TRIP.COM</a
+        >
+      </div>
+      <div class="nav-links">
+        <a href="index.html">หน้าแรก</a>
+        <a href="about.html">เกี่ยวกับเรา</a>
+        <a href="services.html">บริการ</a>
+        <a href="contact.html" class="active">ติดต่อ</a>
+      </div>
+    </nav>
 
-    <hr />
+    <div class="container">
+      <main>
+        <div class="page-header">
+          <h1>ติดต่อฝ่ายบริการลูกค้า</h1>
+          <p>เราพร้อมช่วยเหลือคุณตลอด 24 ชั่วโมง ทุกวัน</p>
+        </div>
 
-    <!-- Contact -->
-    <main>
-      <h1>ติดต่อฝ่ายบริการลูกค้า (Contact Customer Support)</h1>
+        <div
+          class="grid-container"
+          style="
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            align-items: start;
+          "
+        >
+          <section class="form-box" style="margin: 0; width: 100%">
+            <h2 style="color: #0066cc; margin-bottom: 20px">
+              <i class="fa-solid fa-envelope-open-text"></i> ส่งข้อความถึงเรา
+            </h2>
+            <p style="margin-bottom: 20px; color: #666; font-size: 0.9rem">
+              หากคุณมีปัญหาการจองหรือต้องการสอบถามข้อมูลเพิ่มเติม
+              กรุณากรอกแบบฟอร์มด้านล่าง
+            </p>
 
-      <section id="contact-form">
-        <h2>ส่งข้อความถึงเรา</h2>
-        <p>
-          หากคุณมีปัญหาการจองหรือต้องการสอบถามข้อมูลเพิ่มเติม
-          กรุณากรอกแบบฟอร์มด้านล่าง
-        </p>
+            <form action="#" method="post">
+              <div>
+                <label for="name">ชื่อ-นามสกุล:</label>
+                <input
+                  type="text"
+                  id="name"
+                  name="name"
+                  placeholder="ระบุชื่อของคุณ"
+                  required
+                />
+              </div>
 
-        <form action="#" method="post">
-          <div>
-            <label for="name">ชื่อ-นามสกุล (Name):</label><br />
-            <input
-              type="text"
-              id="name"
-              name="name"
-              placeholder="ระบุชื่อของคุณ"
-              required
-            />
+              <div>
+                <label for="email">อีเมล:</label>
+                <input
+                  type="email"
+                  id="email"
+                  name="email"
+                  placeholder="name@example.com"
+                  required
+                />
+              </div>
+
+              <div>
+                <label for="subject">หัวข้อที่ต้องการติดต่อ:</label>
+                <select id="subject" name="subject">
+                  <option value="booking">
+                    สอบถามเรื่องการจอง (Booking Inquiry)
+                  </option>
+                  <option value="refund">การขอคืนเงิน (Refund)</option>
+                  <option value="flight">ปัญหาเที่ยวบิน (Flight Issues)</option>
+                  <option value="hotel">ปัญหาที่พัก (Hotel Issues)</option>
+                  <option value="other">เรื่องอื่นๆ (Other)</option>
+                </select>
+              </div>
+
+              <div>
+                <label for="booking-id">หมายเลขการจอง (ถ้ามี):</label>
+                <input
+                  type="text"
+                  id="booking-id"
+                  name="booking-id"
+                  placeholder="Ex. 123456789"
+                />
+              </div>
+
+              <div>
+                <label for="message">ข้อความรายละเอียด:</label>
+                <textarea
+                  id="message"
+                  name="message"
+                  rows="5"
+                  placeholder="พิมพ์รายละเอียดปัญหาของคุณที่นี่..."
+                  required
+                ></textarea>
+              </div>
+
+              <button
+                type="submit"
+                class="btn btn-primary"
+                style="width: 100%; margin-top: 10px"
+              >
+                ส่งข้อความ
+              </button>
+            </form>
+          </section>
+
+          <div style="display: flex; flex-direction: column; gap: 30px">
+            <section
+              style="
+                background: white;
+                padding: 30px;
+                border-radius: 15px;
+                box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+              "
+            >
+              <h2 style="color: #0066cc; margin-bottom: 20px">
+                <i class="fa-solid fa-building"></i> สำนักงานใหญ่
+              </h2>
+              <address
+                style="font-style: normal; line-height: 1.8; color: #555"
+              >
+                <strong>Trip.com Travel Singapore Pte. Ltd.</strong><br />
+                30 Raffles Place, #29-01<br />
+                Singapore 048622<br />
+                <hr
+                  style="border: 0; border-top: 1px solid #eee; margin: 15px 0"
+                />
+                <strong>ศูนย์บริการลูกค้า (Customer Service):</strong><br />
+                <i class="fa-solid fa-phone" style="color: #ff9900"></i> โทร:
+                +66 2 000 0000 <small>(09:00 - 18:00 น.)</small><br />
+                <i class="fa-solid fa-envelope" style="color: #ff9900"></i>
+                อีเมล: support@trip.com
+              </address>
+            </section>
+
+            <section
+              style="
+                background: white;
+                padding: 10px;
+                border-radius: 15px;
+                box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+                overflow: hidden;
+              "
+            >
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3988.819912629768!2d103.85094931475393!3d1.284898999063554!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31da190c2c92e591%3A0x6f0677465922765b!2s30%20Raffles%20Pl%2C%20Singapore%20048622!5e0!3m2!1sen!2sth!4v1625555555555!5m2!1sen!2sth"
+                width="100%"
+                height="300"
+                style="border: 0; border-radius: 10px"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              >
+              </iframe>
+            </section>
           </div>
-          <br />
+        </div>
+      </main>
+    </div>
 
-          <div>
-            <label for="email">อีเมล (Email):</label><br />
-            <input
-              type="email"
-              id="email"
-              name="email"
-              placeholder="name@example.com"
-              required
-            />
-          </div>
-          <br />
-
-          <div>
-            <label for="subject">หัวข้อที่ต้องการติดต่อ:</label><br />
-            <select id="subject" name="subject">
-              <option value="booking">
-                สอบถามเรื่องการจอง (Booking Inquiry)
-              </option>
-              <option value="refund">การขอคืนเงิน (Refund)</option>
-              <option value="flight">ปัญหาเที่ยวบิน (Flight Issues)</option>
-              <option value="hotel">ปัญหาที่พัก (Hotel Issues)</option>
-              <option value="other">เรื่องอื่นๆ (Other)</option>
-            </select>
-          </div>
-          <br />
-
-          <div>
-            <label for="booking-id">หมายเลขการจอง (Booking ID) - ถ้ามี:</label
-            ><br />
-            <input type="text" id="booking-id" name="booking-id" />
-          </div>
-          <br />
-
-          <div>
-            <label for="message">ข้อความรายละเอียด:</label><br />
-            <textarea
-              id="message"
-              name="message"
-              rows="5"
-              cols="50"
-              placeholder="พิมพ์รายละเอียดปัญหาของคุณที่นี่..."
-              required
-            ></textarea>
-          </div>
-          <br />
-
-          <button type="submit">ส่งข้อความ</button>
-        </form>
-      </section>
-
-      <hr />
-    
- <!-- Address -->
-  <section id="address">
-        <h2>สำนักงานใหญ่ (Headquarters)</h2>
-        <address>
-          <strong>Trip.com Travel Singapore Pte. Ltd.</strong><br />
-          30 Raffles Place, #29-01<br />
-          Singapore 048622<br />
-          <br />
-          <strong>ศูนย์บริการลูกค้า (Customer Service):</strong><br />
-          โทร: +66 2 000 0000 (ภาษาไทย 09:00 - 18:00 น.)<br />
-          อีเมล: support@trip.com
-        </address>
-      </section>
-
-      <hr />
-
-      <section id="map">
-        <h2>แผนที่ตั้ง</h2>
-        <p>ที่ตั้งสำนักงานสิงคโปร์:</p>
-        
-        <iframe
-          src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3988.819912629768!2d103.85094931475393!3d1.284898999063554!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x31da190c2c92e591%3A0x6f0677465922765b!2s30%20Raffles%20Pl%2C%20Singapore%20048622!5e0!3m2!1sen!2sth!4v1625555555555!5m2!1sen!2sth"
-          width="600"
-          height="450"
-          style="border: 0"
-          allowfullscreen=""
-          loading="lazy"
-          referrerpolicy="no-referrer-when-downgrade"
-        ></iframe>
-      </section>
-
-      <hr />
-
+    <footer style="margin-top: 60px">
+      <p>&copy; 2025 Trip.com. All rights reserved.</p>
+    </footer>
   </body>
 </html>
