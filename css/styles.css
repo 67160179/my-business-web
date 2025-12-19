@@ -212,3 +212,31 @@ th {
 tr:nth-child(even) {
   background-color: #f9fcff;
 }
+/* =========================================
+   6. FORMS
+   ========================================= */
+.form-box {
+  background: white;
+  padding: 40px;
+  border-radius: 15px;
+  box-shadow: 0 5px 20px rgba(0, 0, 0, 0.05);
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 8px 0 20px;
+  border: 1px solid #dde5ed;
+  border-radius: 8px;
+  background-color: #fcfdfe;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  border-color: #0066cc;
+}
