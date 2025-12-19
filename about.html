@@ -1,88 +1,192 @@
 <!DOCTYPE html>
 <html lang="th">
   <head>
+    <!-- Metadata & Page Settings -->
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>About Us - Trip.com</title>
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/styles.css" />
+
+    <!-- Font Awesome Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
   </head>
 
   <body>
-      <!-- header -->
-    <header>
-      <h1>Trip.com</h1>
-      <nav>
-        <ul>
-          <li><a href="index.html">หน้าแรก</a></li>
-          <li><a href="about.html">เกี่ยวกับเรา</a></li>
-          <li><a href="services.html">บริการ</a></li>
-          <li><a href="contact.html">ติดต่อ</a></li>
-        </ul>
-      </nav>
-    </header>
-    <hr />
-      <!-- Story -->
-       <main>
-      <section id="story">
-        <h2>เรื่องราวของเรา</h2>
-        <p>
-          Trip.com เป็นหนึ่งในผู้ให้บริการท่องเที่ยวออนไลน์ชั้นนำของโลก และเป็นส่วนหนึ่งของ
-    Ctrip Group ซึ่งก่อตั้งขึ้นตั้งแต่ปี 1999 ด้วยเป้าหมายที่จะยกระดับประสบการณ์การเดินทางให้สะดวก
-    ปลอดภัย และเข้าถึงได้สำหรับทุกคน จากจุดเริ่มต้นเล็ก ๆ เราเติบโตจนให้บริการผู้ใช้งานมากกว่า 
-    400 ล้านคนทั่วโลก พร้อมเครือข่ายโรงแรมกว่า 1.4 ล้านแห่งในกว่า 200 ประเทศและภูมิภาค  
-    เราหมุ่งมั่นพัฒนาเทคโนโลยี ระบบจองที่รวดเร็ว และบริการลูกค้าที่เป็นมิตร เพื่อให้ผู้เดินทางทุกคน
-    สามารถวางแผนการเดินทางได้อย่างมั่นใจ ไม่ว่าจะเป็นทริปพักผ่อน การเดินทางเพื่อธุรกิจ หรือทริปผจญภัย
-    ในฝันของคุณ
-        </p>
-      </section>
+    <!-- =========================
+         Navigation Bar
+         ========================= -->
+    <nav class="nav-bar">
+      <!-- Logo -->
+      <div class="logo">
+        <a href="index.html" style="color: white; text-decoration: none"
+          >TRIP.COM</a
+        >
+      </div>
 
-    <!-- Team -->
-      <section id="team">
-        <h2>ทีมผู้บริหาร</h2>
-        
-        <figure>
-          <img src="image/ceo2.png" alt="James Liang" width="250" />
-          <figcaption>
-            <strong>James Liang</strong><br />
-            ผู้ร่วมก่อตั้งและประธานกรรมการบริหาร
-          </figcaption>
-        </figure>
+      <!-- Navigation Links -->
+      <div class="nav-links">
+        <a href="index.html">หน้าแรก</a>
+        <a href="about.html" class="active">เกี่ยวกับเรา</a>
+        <a href="services.html">บริการ</a>
+        <a href="contact.html">ติดต่อ</a>
+      </div>
+    </nav>
 
-        <figure>
-          <img src="image/ceo.png" alt="Jane Sun" width="250" />
-          <figcaption>
-            <strong>Jane Sun</strong><br />
-            ประธานเจ้าหน้าที่บริหาร (CEO)
-          </figcaption>
-        </figure>
-      </section>
+    <!-- =========================
+         Main Content
+         ========================= -->
+    <div class="container">
+      <main>
+        <!-- Page Header -->
+        <div class="page-header">
+          <h1>เกี่ยวกับเรา</h1>
+          <p>การเดินทางของคุณ คือความมุ่งมั่นของเรา</p>
+        </div>
 
-     <!-- Mission/Vision -->
-      </section>
-      <section id="mission">
-        <h3>พันธกิจและวิสัยทัศน์</h3>
-        <ul>
-          <li><strong>Mission:</strong> มุ่งมั่นสร้างประสบการณ์การเดินทางที่ไร้รอยต่อในทุกขั้นตอน ตั้งแต่ค้นหา เปรียบเทียบราคา
-      ไปจนถึงการจองและการรับบริการหลังการขาย ด้วยแพลตฟอร์มที่ใช้งานง่าย 
-      เทคโนโลยีที่ทันสมัย และทีมงานที่พร้อมช่วยเหลือตลอด 24 ชั่วโมง</li>
-          <li><strong>Vision:</strong> เป็นผู้นำด้านบริการท่องเที่ยวระดับโลกที่ผู้คนไว้วางใจมากที่สุด
-      ด้วยมาตรฐานการให้บริการที่โปร่งใส ปลอดภัย และตอบโจทย์ทุกไลฟ์สไตล์การเดินทาง 
-      พร้อมสร้างแรงบันดาลใจให้ผู้คนออกค้นหาประสบการณ์ใหม่ ๆ จากทั่วทุกมุมโลก</li>
-        </ul>
-      </section>
+        <!-- =========================
+             Company Story Section
+             ========================= -->
+        <section
+          id="story"
+          style="
+            background: white;
+            padding: 40px;
+            border-radius: 12px;
+            margin-bottom: 40px;
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+          "
+        >
+          <h2 style="color: #0066cc; margin-bottom: 20px">เรื่องราวของเรา</h2>
+          <p style="text-indent: 40px; text-align: justify">
+            Trip.com เป็นหนึ่งในผู้ให้บริการท่องเที่ยวออนไลน์ชั้นนำของโลก
+            และเป็นส่วนหนึ่งของ Ctrip Group ซึ่งก่อตั้งขึ้นตั้งแต่ปี 1999
+            ด้วยเป้าหมายที่จะยกระดับประสบการณ์การเดินทางให้สะดวก ปลอดภัย
+            และเข้าถึงได้สำหรับทุกคน จากจุดเริ่มต้นเล็ก ๆ
+            เราเติบโตจนให้บริการผู้ใช้งานมากกว่า 400 ล้านคนทั่วโลก
+            พร้อมเครือข่ายโรงแรมกว่า 1.4 ล้านแห่งในกว่า 200 ประเทศและภูมิภาค
+            เราหมุ่งมั่นพัฒนาเทคโนโลยี ระบบจองที่รวดเร็ว
+            และบริการลูกค้าที่เป็นมิตร เพื่อให้ผู้เดินทางทุกคน
+            สามารถวางแผนการเดินทางได้อย่างมั่นใจ ไม่ว่าจะเป็นทริปพักผ่อน
+            การเดินทางเพื่อธุรกิจ หรือทริปผจญภัย ในฝันของคุณ
+          </p>
+        </section>
 
-      <hr />
-    <!-- Link back -->
-      <section id="back-home">
-        <p>พร้อมออกเดินทางหรือยัง?</p>
-        <a href="index.html">
-            <button>กลับสู่หน้าแรก</button>
-        </a>
-      </section>
+        <!-- =========================
+             Executive Team Section
+             ========================= -->
+        <section id="team">
+          <div class="page-header" style="margin-top: 50px">
+            <h2>ทีมผู้บริหาร</h2>
+          </div>
 
-    </main>
+          <div class="grid-container" style="justify-content: center">
+            <!-- Executive Member -->
+            <figure class="card" style="text-align: center">
+              <img
+                src="image/ceo2.png"
+                alt="James Liang"
+                style="height: 300px; object-fit: cover; width: 100%"
+              />
+              <figcaption class="card-content">
+                <h3 style="color: #0066cc">James Liang</h3>
+                <p>ผู้ร่วมก่อตั้งและประธานกรรมการบริหาร</p>
+              </figcaption>
+            </figure>
 
-    <hr />
-    
+            <!-- Executive Member -->
+            <figure class="card" style="text-align: center">
+              <img
+                src="image/ceo.png"
+                alt="Jane Sun"
+                style="height: 300px; object-fit: cover; width: 100%"
+              />
+              <figcaption class="card-content">
+                <h3 style="color: #0066cc">Jane Sun</h3>
+                <p>ประธานเจ้าหน้าที่บริหาร (CEO)</p>
+              </figcaption>
+            </figure>
+          </div>
+        </section>
+
+        <!-- =========================
+             Mission & Vision Section
+             ========================= -->
+        <section id="mission">
+          <div class="page-header" style="margin-top: 50px">
+            <h2>พันธกิจและวิสัยทัศน์</h2>
+          </div>
+
+          <div class="grid-container">
+            <!-- Mission Card -->
+            <div
+              class="card card-content"
+              style="
+                background-color: #e6f2ff;
+                border: none;
+                text-align: center;
+              "
+            >
+              <i
+                class="fa-solid fa-flag"
+                style="font-size: 2.5rem; color: #ff9900; margin-bottom: 15px"
+              ></i>
+              <h3 style="color: #004080">พันธกิจ (Mission)</h3>
+              <p>
+                มุ่งมั่นสร้างประสบการณ์การเดินทางที่ไร้รอยต่อในทุกขั้นตอน
+                ตั้งแต่ค้นหา เปรียบเทียบราคา
+                ไปจนถึงการจองและการรับบริการหลังการขาย
+                ด้วยแพลตฟอร์มที่ใช้งานง่าย เทคโนโลยีที่ทันสมัย
+                และทีมงานที่พร้อมช่วยเหลือตลอด 24 ชั่วโมง
+              </p>
+            </div>
+
+            <!-- Vision Card -->
+            <div
+              class="card card-content"
+              style="
+                background-color: #e6f2ff;
+                border: none;
+                text-align: center;
+              "
+            >
+              <i
+                class="fa-solid fa-earth-asia"
+                style="font-size: 2.5rem; color: #ff9900; margin-bottom: 15px"
+              ></i>
+              <h3 style="color: #004080">วิสัยทัศน์ (Vision)</h3>
+              <p>
+                เป็นผู้นำด้านบริการท่องเที่ยวระดับโลกที่ผู้คนไว้วางใจมากที่สุด
+                ด้วยมาตรฐานการให้บริการที่โปร่งใส ปลอดภัย
+                และตอบโจทย์ทุกไลฟ์สไตล์การเดินทาง
+                พร้อมสร้างแรงบันดาลใจให้ผู้คนออกค้นหาประสบการณ์ใหม่ ๆ
+                จากทั่วทุกมุมโลก
+              </p>
+            </div>
+          </div>
+        </section>
+
+        <!-- =========================
+             Back to Home Section
+             ========================= -->
+        <section id="back-home" style="text-align: center; margin-top: 60px">
+          <p style="margin-bottom: 15px; font-size: 1.2rem; color: #555">
+            พร้อมออกเดินทางหรือยัง?
+          </p>
+          <a href="index.html" class="btn btn-primary">
+            <i class="fa-solid fa-house"></i> กลับสู่หน้าแรก
+          </a>
+        </section>
+      </main>
+    </div>
+
+    <!-- =========================
+         Footer
+         ========================= -->
     <footer>
       <p>© 2025 Trip.com. All rights reserved.</p>
     </footer>
