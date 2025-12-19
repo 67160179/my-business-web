@@ -1,5 +1,5 @@
 /* =========================================
-   1. FONTS & RESET
+   FONTS & RESET
    ========================================= */
 @import url("https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;700&family=Roboto:wght@400;500&display=swap");
 
@@ -16,7 +16,7 @@ body {
   background-color: #f4f8fb; /* สีฟ้าอ่อนจางๆ สบายตา */
 }
 /* =========================================
-   2. NAVIGATION BAR
+   NAVIGATION BAR
    ========================================= */
 .nav-bar {
   background-color: #0066cc; /* สีน้ำเงินหลักของ Trip.com */
@@ -59,7 +59,7 @@ body {
   color: #fff;
 }
 /* =========================================
-   3. HERO SECTION (Travel Vibe)
+   HERO SECTION (Travel Vibe)
    ========================================= */
 .hero {
   height: 60vh;
@@ -89,7 +89,7 @@ body {
   text-shadow: 1px 1px 2px rgba(0, 0, 0, 0.3);
 }
 /* =========================================
-   4. COMPONENTS & LAYOUT
+   COMPONENTS & LAYOUT
    ========================================= */
 .container {
   max-width: 1200px;
@@ -178,4 +178,37 @@ body {
 .card h3 {
   color: #0066cc;
   margin-bottom: 10px;
+}
+/* =========================================
+   TABLES (Membership)
+   ========================================= */
+.table-responsive {
+  overflow-x: auto;
+  margin-bottom: 40px;
+  background: white;
+  border-radius: 10px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  min-width: 600px;
+}
+
+th,
+td {
+  padding: 15px 20px;
+  text-align: center;
+  border-bottom: 1px solid #eee;
+}
+
+th {
+  background-color: #0066cc;
+  color: white;
+  font-weight: 500;
+}
+
+tr:nth-child(even) {
+  background-color: #f9fcff;
 }
