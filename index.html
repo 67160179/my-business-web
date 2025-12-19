@@ -1,94 +1,135 @@
 <!DOCTYPE html>
 <html lang="th">
   <head>
+    <!-- Metadata & Page Settings -->
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Trip.com - จองตั๋วเที่ยวบินและโรงแรม</title>
+
+    <!-- Main CSS -->
     <link rel="stylesheet" href="css/styles.css" />
+
+    <!-- Font Awesome Icons -->
     <link
       rel="stylesheet"
       href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
     />
   </head>
-  <body>
-    <!-- header -->
-    <header>
-      <h1>Trip.com - จองตั๋วเที่ยวบินและโรงแรม</h1>
-      <picture>
-        <source srcset="image/Logo.png" media="(min-width: 800px)" />
-        <source srcset="image/Logo.png" media="(max-width: 799px)" />
-        <img src="image/Logo.png" alt="Logo" width="200" />
-      </picture>
-      <hr />
-      <!-- Navigation Menu-->
-      <nav>
-        <ul>
-          <li><a href="index.html">หน้าแรก</a></li>
-          <li><a href="about.html">เกี่ยวกับเรา</a></li>
-          <li><a href="services.html">บริการ</a></li>
-          <li><a href="contact.html">ติดต่อ</a></li>
-        </ul>
-      </nav>
-    </header>
 
-    <hr />
-    <!-- Hero section -->
-    <main>
-      <section id="Hero section">
+  <body>
+    <!-- =========================
+         Navigation Bar
+         ========================= -->
+    <nav class="nav-bar">
+      <!-- Logo -->
+      <div class="logo">
+        <a href="index.html" style="color: white; text-decoration: none">
+          TRIP.COM
+        </a>
+      </div>
+
+      <!-- Navigation Links -->
+      <div class="nav-links">
+        <a href="index.html" class="active">หน้าแรก</a>
+        <a href="about.html">เกี่ยวกับเรา</a>
+        <a href="services.html">บริการ</a>
+        <a href="contact.html">ติดต่อ</a>
+      </div>
+    </nav>
+
+    <!-- =========================
+         Hero Section
+         ========================= -->
+    <header class="hero">
+      <div class="hero-content">
         <h2>ค้นหาการเดินทางครั้งต่อไปของคุณ</h2>
         <p>
-          ดีลที่ดีที่สุดสำหรับที่พัก เที่ยวบิน และรถไฟทั่วโลก จองง่าย จ่ายสะดวก
-          พร้อมบริการช่วยเหลือตลอด 24 ชั่วโมง
+          ดีลที่ดีที่สุดสำหรับที่พัก เที่ยวบิน และรถไฟทั่วโลก <br />
+          จองง่าย จ่ายสะดวก พร้อมบริการช่วยเหลือตลอด 24 ชั่วโมง
         </p>
-        <button>ค้นหาเที่ยวบิน</button>
-        <button>ค้นหาโรงแรม</button>
-        <button>ค้นหาตั๋วรถไฟ</button>
-      </section>
-      <hr />
 
-      <!-- Featured services -->
-      <section id="Featured services">
-        <h2>บริการยอดนิยม</h2>
+        <!-- Call to Action Buttons -->
+        <div style="margin-top: 20px">
+          <a href="services.html" class="btn btn-primary">
+            <i class="fa-solid fa-plane"></i> ค้นหาเที่ยวบิน
+          </a>
+          <a href="services.html" class="btn btn-outline">
+            <i class="fa-solid fa-hotel"></i> ค้นหาโรงแรม
+          </a>
+        </div>
+      </div>
+    </header>
 
-        <article>
-          <h3>Flights (เที่ยวบิน)</h3>
-          <p>
-            เปรียบเทียบราคาตั๋วเครื่องบินจากสายการบินทั่วโลก
-            พร้อมโปรโมชั่นพิเศษสำหรับเส้นทางยอดฮิต
-          </p>
-        </article>
+    <!-- =========================
+         Main Content
+         ========================= -->
+    <div class="container">
+      <main>
+        <!-- Page Header -->
+        <div class="page-header">
+          <h1>บริการยอดนิยม</h1>
+          <p>เลือกบริการที่คุณต้องการ</p>
+        </div>
 
-        <article>
-          <h3>Hotels (โรงแรม)</h3>
-          <p>
-            ดีลโรงแรมสุดคุ้มจากที่พักคุณภาพ เลือกได้ตามงบ พักผ่อนอย่างสบายใจ
-          </p>
-        </article>
+        <!-- Services Grid -->
+        <div class="grid-container">
+          <!-- Flight Service Card -->
+          <article class="card">
+            <img src="image/flight.jpg" alt="Flights" />
+            <div class="card-content">
+              <i
+                class="fa-solid fa-plane-departure"
+                style="font-size: 2rem; color: #0066cc; margin-bottom: 10px"
+              ></i>
+              <h3>Flights (เที่ยวบิน)</h3>
+              <p>
+                เปรียบเทียบราคาตั๋วเครื่องบินจากสายการบินทั่วโลก
+                พร้อมโปรโมชั่นพิเศษสำหรับเส้นทางยอดฮิต
+              </p>
+            </div>
+          </article>
 
-        <article>
-          <h3>Train Tickets (ตั๋วรถไฟ)</h3>
-          <p>
-            ตั๋วรถไฟทั่วประเทศและต่างประเทศในที่เดียว เลือกเวลาได้หลากหลาย
-            เดินทางสบายกว่าเดิม
-          </p>
-        </article>
-      </section>
-    </main>
+          <!-- Hotel Service Card -->
+          <article class="card">
+            <img src="image/hotel.jpg" alt="Hotels" />
+            <div class="card-content">
+              <i
+                class="fa-solid fa-hotel"
+                style="font-size: 2rem; color: #0066cc; margin-bottom: 10px"
+              ></i>
+              <h3>Hotels (โรงแรม)</h3>
+              <p>
+                ดีลโรงแรมสุดคุ้มจากที่พักคุณภาพ เลือกได้ตามงบ พักผ่อนอย่างสบายใจ
+              </p>
+            </div>
+          </article>
 
-    <hr />
+          <!-- Train Service Card -->
+          <article class="card">
+            <img src="image/train.jpg" alt="Trains" />
+            <div class="card-content">
+              <i
+                class="fa-solid fa-train"
+                style="font-size: 2rem; color: #0066cc; margin-bottom: 10px"
+              ></i>
+              <h3>Train Tickets (ตั๋วรถไฟ)</h3>
+              <p>
+                ตั๋วรถไฟทั่วประเทศและต่างประเทศในที่เดียว เลือกเวลาได้หลากหลาย
+                เดินทางสบายกว่าเดิม
+              </p>
+            </div>
+          </article>
+        </div>
+      </main>
+    </div>
 
-    <!-- Footer -->
+    <!-- =========================
+         Footer
+         ========================= -->
     <footer>
       <p>
         &copy; 2025 Trip.com Travel Singapore Pte. Ltd. All rights reserved.
       </p>
-      <nav>
-        <ul>
-          <li><a href="index.html">หน้าแรก</a></li>
-          <li><a href="services.html">บริการ</a></li>
-          <li><a href="contact.html">ช่วยเหลือ</a></li>
-        </ul>
-      </nav>
     </footer>
   </body>
 </html>
