@@ -1,100 +1,168 @@
 <!DOCTYPE html>
 <html lang="th">
   <head>
+    <!-- Metadata -->
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Services - Trip.com</title>
+
+    <!-- Main CSS -->
+    <link rel="stylesheet" href="css/styles.css" />
+
+    <!-- Font Awesome Icons -->
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
   </head>
 
   <body>
-    <!-- header -->
-    <header>
-      <h1>Trip.com</h1>
-      <nav>
-        <ul>
-          <li><a href="index.html">หน้าแรก</a></li>
-          <li><a href="about.html">เกี่ยวกับเรา</a></li>
-          <li><a href="services.html">บริการ</a></li>
-          <li><a href="contact.html">ติดต่อ</a></li>
-        </ul>
-      </nav>
-    </header>
+    <!-- =========================
+         Navigation Bar
+         ========================= -->
+    <nav class="nav-bar">
+      <!-- Logo -->
+      <div class="logo">
+        <a href="index.html" style="color: white; text-decoration: none"
+          >TRIP.COM</a
+        >
+      </div>
 
-    <hr />
-<main>
-    <!-- Section -->
-      <section>
-        <h2>1. จองตั๋วเที่ยวบิน (Flights)</h2>
-        <p>
-          ค้นหาและเปรียบเทียบราคาตั๋วเครื่องบินจากสายการบินทั่วโลกกว่า 5,000 เส้นทาง 
-          พร้อมโปรโมชั่นพิเศษและดีลราคาถูกที่สุดสำหรับการเดินทางของคุณ
-        </p>
-      </section>
+      <!-- Navigation Links -->
+      <div class="nav-links">
+        <a href="index.html">หน้าแรก</a>
+        <a href="about.html">เกี่ยวกับเรา</a>
+        <a href="services.html" class="active">บริการ</a>
+        <a href="contact.html">ติดต่อ</a>
+      </div>
+    </nav>
 
-      <section>
-        <h2>2. จองโรงแรม (Hotels)</h2>
-        <p>
-          เลือกจองที่พักที่ถูกใจจากตัวเลือกกว่า 1.4 ล้านแห่งทั่วโลก 
-          ตั้งแต่โฮสเทลราคาประหยัดไปจนถึงรีสอร์ตหรูระดับ 5 ดาว พร้อมรีวิวจากผู้เข้าพักจริง
-        </p>
-      </section>
+    <!-- =========================
+         Main Content
+         ========================= -->
+    <div class="container">
+      <main>
+        <!-- Page Header -->
+        <div class="page-header">
+          <h1>บริการทั้งหมด</h1>
+          <p>เราคัดสรรดีลที่ดีที่สุดเพื่อการเดินทางของคุณ</p>
+        </div>
 
-      <section>
-        <h2>3. จองตั๋วรถไฟ (Train Tickets)</h2>
-        <p>
-          บริการจองตั๋วรถไฟที่ครอบคลุมเส้นทางในประเทศจีน เกาหลีใต้ สหราชอาณาจักร และยุโรป 
-          จองง่ายผ่านแอปพลิเคชัน ไม่ต้องไปต่อคิวซื้อที่สถานี
-        </p>
-      </section>
+        <!-- =========================
+             Services Cards
+             ========================= -->
+        <div class="grid-container">
+          <!-- Flight Service -->
+          <article class="card">
+            <img src="image/flight.jpg" alt="Flights" />
+            <div class="card-content">
+              <h2
+                style="font-size: 1.5rem; color: #0066cc; margin-bottom: 10px"
+              >
+                <i class="fa-solid fa-plane-departure"></i> 1. จองตั๋วเที่ยวบิน
+              </h2>
+              <p>
+                ค้นหาและเปรียบเทียบราคาตั๋วเครื่องบินจากสายการบินทั่วโลกกว่า
+                5,000 เส้นทาง
+                พร้อมโปรโมชั่นพิเศษและดีลราคาถูกที่สุดสำหรับการเดินทางของคุณ
+              </p>
+            </div>
+          </article>
 
-      <hr />
+          <!-- Hotel Service -->
+          <article class="card">
+            <img src="image/hotel.jpg" alt="Hotels" />
+            <div class="card-content">
+              <h2
+                style="font-size: 1.5rem; color: #0066cc; margin-bottom: 10px"
+              >
+                <i class="fa-solid fa-hotel"></i> 2. จองโรงแรม
+              </h2>
+              <p>
+                เลือกจองที่พักที่ถูกใจจากตัวเลือกกว่า 1.4 ล้านแห่งทั่วโลก
+                ตั้งแต่โฮสเทลราคาประหยัดไปจนถึงรีสอร์ตหรูระดับ 5 ดาว
+                พร้อมรีวิวจากผู้เข้าพักจริง
+              </p>
+            </div>
+          </article>
 
-      <!-- Membership -->
-<section id="membership">
-        <h2>ตารางสิทธิประโยชน์สมาชิก (Trip.com Rewards)</h2>
-        
-        <table border="1" cellpadding="10" cellspacing="0" width="100%">
-          <thead>
-            <tr style="background-color: #eee;">
-              <th>ระดับสมาชิก</th>
-              <th>Trip Coins (คะแนนสะสม)</th>
-              <th>ส่วนลดโรงแรม</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr>
-              <td><strong>Silver</strong></td>
-              <td>รับเพิ่ม 0%</td>
-              <td>ลดสูงสุด 5%</td>
-            </tr>
-            <tr>
-              <td><strong>Gold</strong></td>
-              <td>รับเพิ่ม 10%</td>
-              <td>ลดสูงสุด 10%</td>
-            </tr>
-            <tr>
-              <td><strong>Platinum</strong></td>
-              <td>รับเพิ่ม 30%</td>
-              <td>ลดสูงสุด 15%</td>
-            </tr>
-            <tr>
-              <td><strong>Diamond</strong></td>
-              <td>รับเพิ่ม 40%</td>
-              <td>ลดสูงสุด 20% + สิทธิ์เข้า Lounge</td>
-            </tr>
-          </tbody>
-        </table>
-        
-      </section>
-    </main>
+          <!-- Train Ticket Service -->
+          <article class="card">
+            <img src="image/train.jpg" alt="Trains" />
+            <div class="card-content">
+              <h2
+                style="font-size: 1.5rem; color: #0066cc; margin-bottom: 10px"
+              >
+                <i class="fa-solid fa-train"></i> 3. จองตั๋วรถไฟ
+              </h2>
+              <p>
+                บริการจองตั๋วรถไฟที่ครอบคลุมเส้นทางในประเทศจีน เกาหลีใต้
+                สหราชอาณาจักร และยุโรป จองง่ายผ่านแอปพลิเคชัน
+                ไม่ต้องไปต่อคิวซื้อที่สถานี
+              </p>
+            </div>
+          </article>
+        </div>
 
-    <hr />
-    <!-- Footer -->
+        <!-- =========================
+             Membership Section
+             ========================= -->
+        <section id="membership" style="margin-top: 60px">
+          <h2 style="text-align: center; color: #0066cc; margin-bottom: 30px">
+            <i class="fa-solid fa-crown"></i> ตารางสิทธิประโยชน์สมาชิก (Trip.com
+            Rewards)
+          </h2>
+
+          <!-- Membership Table -->
+          <div class="table-responsive">
+            <table>
+              <thead>
+                <tr>
+                  <th>ระดับสมาชิก</th>
+                  <th>Trip Coins (คะแนนสะสม)</th>
+                  <th>ส่วนลดโรงแรม</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td style="font-weight: bold; color: #7f8c8d">Silver</td>
+                  <td>รับเพิ่ม 0%</td>
+                  <td>ลดสูงสุด 5%</td>
+                </tr>
+                <tr>
+                  <td style="font-weight: bold; color: #f1c40f">Gold</td>
+                  <td>รับเพิ่ม 10%</td>
+                  <td>ลดสูงสุด 10%</td>
+                </tr>
+                <tr>
+                  <td style="font-weight: bold; color: #34495e">Platinum</td>
+                  <td>รับเพิ่ม 30%</td>
+                  <td>ลดสูงสุด 15%</td>
+                </tr>
+                <tr>
+                  <td style="font-weight: bold; color: #3498db">Diamond</td>
+                  <td>รับเพิ่ม 40%</td>
+                  <td>ลดสูงสุด 20% + สิทธิ์เข้า Lounge</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <!-- Back to Home Button -->
+        <section style="text-align: center; margin-top: 50px">
+          <a href="index.html" class="btn btn-primary">
+            <i class="fa-solid fa-house"></i> กลับสู่หน้าแรก
+          </a>
+        </section>
+      </main>
+    </div>
+
+    <!-- =========================
+         Footer
+         ========================= -->
     <footer>
       <p>© 2025 Trip.com. All rights reserved.</p>
     </footer>
-  </body>
-</html>
-
   </body>
 </html>
